@@ -1,0 +1,41 @@
+name: Publish M.A.S.S. 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['MASS_v1.0.0.zip', '.github/workflows/release-mass-1.0.0.yml']
+
+permissions: {}
+jobs:
+  release:
+    if: github.repository == 'Trevari31/M.A.S.S.-More-Accurately-Simulated-Singularities-'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Check the release files and publish the verified ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          file=MASS_v1.0.0.zip
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            echo "Release v1.0.0 already exists."
+            exit 0
+          fi
+          for path in "$file" CHANGELOG.txt .github/release-1.0.0.md; do
+            curl --fail --silent --show-error --location --retry 3 --create-dirs --output "$path" \
+              "https://raw.githubusercontent.com/$GH_REPO/$GITHUB_SHA/$path"
+          done
+          echo "aedef4452c920d569ce04db3c2a9002b31ab0f5d711c63f5000c1180723b5004  $file" | sha256sum --check -
+          unzip -tq "$file"
+          unzip -p "$file" MASS/CHANGELOG.txt | cmp - CHANGELOG.txt
+          gh release create v1.0.0 "$file" --target "$GITHUB_SHA" --latest \
+            --title "M.A.S.S. 1.0.0 — More Accurately Simulated Singularities" \
+            --notes-file .github/release-1.0.0.md
+          mkdir verification
+          gh release download v1.0.0 --pattern "$file" --dir verification
+          cmp "$file" "verification/$file"
+          gh release view v1.0.0 --json url --jq '.url'

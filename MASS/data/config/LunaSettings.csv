@@ -1,0 +1,29 @@
+fieldID,fieldName,fieldType,defaultValue,secondaryValue,fieldDescription,minValue,maxValue,tab
+trevari31MassHeader1,Accretion disks,Header,Accretion disks,,,,,Black holes
+trevari31MassDiskMode,Disk selection,Radio,Automatic,"Automatic,Disk,Diskless",Automatic follows nearby dust and inward spirals. Disk and Diskless force one appearance in systems and hyperspace.,,,Black holes
+trevari31MassDiskLimit,Dust distance,Int,12,,Maximum gap in black hole radii for automatic selection. Tagged accretion disks and spirals reaching the center still count.,1,36,Black holes
+trevari31MassDiskSpeed,Rotation speed,Double,1.0,,Affects the disk and its moving halo in systems and the disk inside the window. Set to 0 to pause rotation. The default is 1.,0,3,Black holes
+trevari31MassReverseFlow,Reverse rotation,Boolean,false,,Flip the direction calculated from the local rings or companion orbit. Orbital paths stay the same.,,,Black holes
+trevari31MassHeader2,Gravitational lensing,Header,Gravitational lensing,,,,,Black holes
+trevari31MassLensing,In-system lensing,Boolean,true,,Bend the background around black holes inside star systems. The diskless window has its own switch.,,,Black holes
+trevari31MassLensStrength,Lensing strength,Double,2.5,,Controls light bending in both views wherever lensing is enabled. The default is 2.5.,0.5,5,Black holes
+trevari31MassHeader3,Disk highlights,Header,Disk highlights,,,,,Lighting
+trevari31MassBloom,Disk bloom,Boolean,true,,Scatter a little light around the brightest parts of the accretion disk in the system view.,,,Lighting
+trevari31MassBloomStrength,Bloom strength,Double,1.0,,Multiply the light scattered by disk bloom. The default is 1.,0.1,2,Lighting
+trevari31MassHalo,Moving halo,Boolean,true,,"Add the thin, animated amber light around an accreting black hole. Diskless holes stay dark.",,,Lighting
+trevari31MassHaloStrength,Halo strength,Double,1.0,,Multiply the brightness of the moving halo. The default is 1.,0.1,2,Lighting
+trevari31MassHeader4,Dust and debris,Header,Dust and debris,,,,,Lighting
+trevari31MassAmberLighting,Amber illumination,Boolean,true,,Apply amber lighting and tint rings near accreting black holes. Turn off to keep the game lighting on surrounding objects. Diskless holes always keep their original lighting.,,,Lighting
+trevari31MassRingFilter,Ring color filter,Boolean,true,,Correct the color of lit dust and debris on screen. Turn off to use the simpler ring tint. Requires amber illumination.,,,Lighting
+trevari31MassSoftenOverlap,Soften overlapping bands,Boolean,false,,Reduce opacity on overlapping secondary debris bands. Leave off for original opacity.,,,Lighting
+trevari31MassHeader5,Black hole windows,Header,Black hole windows,,,,,Hyperspace
+trevari31MassJumpLight,Enable window changes,Boolean,true,,Turn off to disable all runtime window changes. The game always draws the purple rim.,,,Hyperspace
+trevari31MassPortalImages,Animated interiors,Boolean,true,,Show the rotating disk or lensed black shadow. Turn off for the simpler amber preview. Requires window changes.,,,Hyperspace
+trevari31MassMatchYellowStar,Yellow-star size,Boolean,true,,Match the typical yellow-star opening. Turn off to keep the native black hole size. Requires animated interiors.,,,Hyperspace
+trevari31MassPortalLens,Diskless lensing,Boolean,true,,Bend the starfield as you pan across a diskless window. Uses the shared lensing strength and requires animated interiors.,,,Hyperspace
+trevari31MassHeader6,Black hole icons,Header,Black hole icons,,,,,Maps and logs
+trevari31MassMapScale,Intel icon size,Double,1.0,,Scale the Intel map spiral. A value of 1 keeps its normal size. Reopen the map after saving changes.,0.5,1.5,Maps and logs
+trevari31MassStarscapeScale,Starfield icon size,Double,1.0,,Scale the starfield spiral independently. A value of 1 keeps its normal size. Reopen the map after saving changes.,0.5,1.5,Maps and logs
+trevari31MassIconBrightness,Icon brightness,Double,1.0,,Dim the shared black hole icon tint while keeping the amber artwork. A value of 1 keeps the full brightness.,0.35,1,Maps and logs
+trevari31MassHeader7,Troubleshooting,Header,Troubleshooting,,,,,Maps and logs
+trevari31MassDiagnostics,Log visual choices,Boolean,false,,Log disk selection and window sizing to starsector.log for troubleshooting.,,,Maps and logs

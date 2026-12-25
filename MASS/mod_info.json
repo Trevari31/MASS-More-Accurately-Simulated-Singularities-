@@ -1,0 +1,12 @@
+{
+  "id": "trevari31_mass",
+  "name": "More Accurately Simulated Singularities (M.A.S.S.)",
+  "author": "Trevari31",
+  "version": "1.0.0",
+  "description": "M.A.S.S. gives black holes rotating amber disks or dark, lensed silhouettes based on nearby dust. See the same black hole through its hyperspace jump point. Includes new map icons and optional LunaLib settings.",
+  "gameVersion": "0.98.5a-RC10",
+  "jars": [
+    "jars/mass.jar"
+  ],
+  "modPlugin": "trevari31mass.MassMod"
+}

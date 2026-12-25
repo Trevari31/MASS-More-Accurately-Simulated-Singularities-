@@ -1,0 +1,25 @@
+{
+  "black_hole": {
+    "icon": "graphics/icons/blackhole.png",
+    "starscapeIcon": "graphics/starscape/blackhole.png",
+    "iconColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "starCoronaColor": [
+      255,
+      144,
+      64,
+      42
+    ],
+    "atmosphereColor": [
+      255,
+      190,
+      110,
+      24
+    ],
+    "starCoronaSprite": "graphics/trevari31_mass/fx/star_halo.png"
+  }
+}

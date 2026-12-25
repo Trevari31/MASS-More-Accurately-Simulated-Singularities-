@@ -1,0 +1,89 @@
+{
+  "trevari31_mass_disk": {
+    "defaultName": "Accretion disk",
+    "nameInText": "accretion disk",
+    "radius": 1,
+    "defaultRadius": 1,
+    "interactable": false,
+    "discoverable": false,
+    "showIconOnMap": false,
+    "showNameOnMap": false,
+    "showInCampaign": true,
+    "renderCircleIndicator": false,
+    "renderShadow": false,
+    "tags": [
+      "non_clickable",
+      "no_entity_tooltip"
+    ],
+    "layers": [
+      "TERRAIN_2",
+      "TERRAIN_4"
+    ],
+    "pluginClass": "trevari31mass.AccretionDisk"
+  },
+  "trevari31_mass_halo": {
+    "defaultName": "Rim light",
+    "nameInText": "rim light",
+    "radius": 1,
+    "defaultRadius": 1,
+    "interactable": false,
+    "discoverable": false,
+    "showIconOnMap": false,
+    "showNameOnMap": false,
+    "showInCampaign": true,
+    "renderCircleIndicator": false,
+    "renderShadow": false,
+    "tags": [
+      "non_clickable",
+      "no_entity_tooltip"
+    ],
+    "layers": [
+      "TERRAIN_5"
+    ],
+    "pluginClass": "trevari31mass.RimLight"
+  },
+  "trevari31_mass_rings": {
+    "defaultName": "Ring light",
+    "nameInText": "ring light",
+    "radius": 1,
+    "defaultRadius": 1,
+    "interactable": false,
+    "discoverable": false,
+    "showIconOnMap": false,
+    "showNameOnMap": false,
+    "showInCampaign": true,
+    "renderCircleIndicator": false,
+    "renderShadow": false,
+    "tags": [
+      "non_clickable",
+      "no_entity_tooltip"
+    ],
+    "layers": [
+      "TERRAIN_3",
+      "TERRAIN_4"
+    ],
+    "pluginClass": "trevari31mass.RingLight"
+  },
+  "trevari31_mass_portals": {
+    "defaultName": "Portal centers",
+    "nameInText": "portal centers",
+    "radius": 1,
+    "defaultRadius": 1,
+    "interactable": false,
+    "discoverable": false,
+    "showIconOnMap": false,
+    "showNameOnMap": false,
+    "showInCampaign": true,
+    "renderCircleIndicator": false,
+    "renderShadow": false,
+    "tags": [
+      "non_clickable",
+      "no_entity_tooltip"
+    ],
+    "layers": [
+      "TERRAIN_5",
+      "TERRAIN_6"
+    ],
+    "pluginClass": "trevari31mass.PortalLayer"
+  }
+}

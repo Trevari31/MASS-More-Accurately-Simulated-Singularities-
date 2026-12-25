@@ -1,0 +1,34 @@
+{
+  "graphics": {
+    "trevari31_mass": {
+      "disk": "graphics/trevari31_mass/disk.png",
+      "rings_dust0": "graphics/trevari31_mass/rings_dust0.png",
+      "rings_ice0": "graphics/trevari31_mass/rings_ice0.png",
+      "halo": "graphics/trevari31_mass/fx/star_halo.png",
+      "rings_special0": "graphics/trevari31_mass/rings_special0.png",
+      "rings_asteroids0": "graphics/trevari31_mass/rings_asteroids0.png",
+      "rings_asteroid0": "graphics/trevari31_mass/rings_asteroids0.png"
+    }
+  },
+  "trevari31MassReverseFlow": false,
+  "trevari31MassHalo": true,
+  "trevari31MassRingFilter": true,
+  "trevari31MassJumpLight": true,
+  "trevari31MassDiskMode": 0,
+  "trevari31MassDiskLimit": 12,
+  "trevari31MassLensing": true,
+  "trevari31MassBloom": true,
+  "trevari31MassDiagnostics": false,
+  "trevari31MassPortalImages": true,
+  "trevari31MassSoftenOverlap": false,
+  "trevari31MassMatchYellowStar": true,
+  "trevari31MassDiskSpeed": 1.0,
+  "trevari31MassLensStrength": 2.5,
+  "trevari31MassBloomStrength": 1.0,
+  "trevari31MassHaloStrength": 1.0,
+  "trevari31MassAmberLighting": true,
+  "trevari31MassPortalLens": true,
+  "trevari31MassMapScale": 1.0,
+  "trevari31MassStarscapeScale": 1.0,
+  "trevari31MassIconBrightness": 1.0
+}

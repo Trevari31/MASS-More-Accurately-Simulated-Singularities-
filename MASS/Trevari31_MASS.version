@@ -1,0 +1,12 @@
+{
+  "masterVersionFile": "https://raw.githubusercontent.com/Trevari31/M.A.S.S.-More-Accurately-Simulated-Singularities-/main/Trevari31_MASS.version",
+  "modName": "More Accurately Simulated Singularities (M.A.S.S.)",
+  "modVersion": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "modThreadId": 0,
+  "directDownloadURL": "https://github.com/Trevari31/M.A.S.S.-More-Accurately-Simulated-Singularities-/releases/download/v1.0.0/MASS_v1.0.0.zip",
+  "changelogURL": "https://raw.githubusercontent.com/Trevari31/M.A.S.S.-More-Accurately-Simulated-Singularities-/main/CHANGELOG.txt"
+}
