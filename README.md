@@ -2,7 +2,7 @@
 
 **A visual mod for Starsector 0.98.5a-RC10** · Version 1.0.0 · By Trevari31
 
-[**Download M.A.S.S. 1.0.0**](https://github.com/Trevari31/M.A.S.S.-More-Accurately-Simulated-Singularities-/releases/download/v1.0.0/MASS_v1.0.0.zip) · [Installation](#installation) · [Settings](#settings) · [Changelog](./CHANGELOG.txt)
+[**Download M.A.S.S. 1.0.0**](https://github.com/Trevari31/MASS-More-Accurately-Simulated-Singularities-/releases/download/v1.0.0/MASS_v1.0.0.zip) · [Installation](#installation) · [Settings](#settings) · [Changelog](./CHANGELOG.txt)
 
 I made M.A.S.S. because I wanted Starsector’s black holes to look more realistic. When I saw dust spiraling toward a black hole, I wanted to see it feed an accretion disk. For a black hole with no nearby dust, I wanted the bending of starlight to give it away.
 
