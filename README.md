@@ -8,12 +8,12 @@ I made M.A.S.S. because I wanted Starsector’s black holes to look more realist
 
 ## In-game screenshots
 
-**Accretion disk · Gamma Mayda**  
+**Black hole with accretion disk**  
 The inner edge glows white-hot. Amber spiral arms light up the surrounding dust rings.
 
 [![An amber accretion disk and illuminated dust rings in the Gamma Mayda system](./screenshots/accretion-disk.webp)](./screenshots/accretion-disk.webp)
 
-**Diskless black hole · Gamma Mbombo**  
+**Diskless black hole**  
 Pan the camera to see the stars and nebula bend around the black hole’s shadow.
 
 [![Starlight and a golden nebula bending around a diskless black hole in Gamma Mbombo](./screenshots/diskless-lensing.webp)](./screenshots/diskless-lensing.webp)
