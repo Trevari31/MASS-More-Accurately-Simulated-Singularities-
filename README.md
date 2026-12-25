@@ -1,4 +1,4 @@
-# More Accurately Simulated Singularities (M.A.S.S.)
+# M.A.S.S. (More Accurately Simulated Singularities)
 
 **A visual mod for Starsector 0.98.5a-RC10** · Version 1.0.0 · By Trevari31
 
